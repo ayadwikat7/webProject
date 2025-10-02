@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@400..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Scheherazade+New:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&display=swap');
+
+.pattern {
+    background-image: url("../imge/header.png");
+    background-repeat: repeat-x;
+    background-size: contain;
+    height: 80px;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+.header {
+    display: flex;
+    justify-content: space-between; /* يوزع العناصر يمين ويسار */
+    align-items: center;
+    width: 100%;
+    padding: 0 20px; /* مسافة داخلية يمين ويسار */
+    box-sizing: border-box; /* يحسب البادينغ من العرض */
+}
+.body{
+    margin: 0;
+    padding: 0;
+}
+.Yourimage{
+    position: absolute;
+    text-align: center;
+    height: 100px;
+    margin: 0px 800px ;
+    width: fit-content;
+
+
+}
+.Yourimage img{
+    width: 420px;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 50%;
+    display: block;
+
+}
+.text{
+    margin-bottom: 30px;
+    font-family: "Aref Ruqaa", serif;
+    font-weight: 700;
+    font-style: normal;
+}
+.Yourimage .text p {
+    font-size: 18px;
+    color: rgba(165,42,42,0.7);
+    margin: 0 0 5px;
+}
+.Yourimage .text h3 {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 10px  5px ; /* مسافة بسيطة فوق وتحت */
+}
+.discribIcon{
+    margin-right: 15px;
+    font-family: "Scheherazade New", serif;
+    font-weight: 500;
+    font-style: normal;
+
+}
+.ButtonProfile{
+    background-color: white;
+    border: black solid 1px;
+    border-radius: 20px;
+    height:50px;
+    width: 300px;
+    text-align: right;
+    padding: 10px;
+
+}
+.profile {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: flex-end;
+    background-color: brown;
+    width: fit-content;
+    padding: 20px;
+    border-radius: 10px;
+    margin:60px 40px;
+    border: black solid 1px;
+}
+
+.ButtonProfile i {
+    font-size: 18px; /* غيري الرقم لتكبير/تصغير */
+}
+
+
+/* الأيقونات على اليسار */
+.icons {
+    display: flex;
+    gap: 25px;
+    font-size: 23px;
+    cursor: pointer;
+    color: brown;
+}
+.icons i{
+    color: brown;
+}
+
+/* النص في النص */
+.welcome-text {
+    text-align: center;
+    margin-right: 150px;
+    flex: 1;                /* ياخد المساحة الفاضية */
+    font-size: 28px;
+    font-family: "Reem Kufi", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;;
+    white-space: nowrap;
+
+}
+.icons a i {
+    color: #D6230D;
+}
+
+/* اللوجو يضل على اليمين */
+.logo {
+    width: 120px;
+    height: auto;
+}
